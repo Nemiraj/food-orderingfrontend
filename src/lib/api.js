@@ -1,4 +1,4 @@
-const BASE = import.meta.env.VITE_API_URL || 'http://localhost:5001/api';
+const BASE = import.meta.env.VITE_API_URL || 'https://food-orderingbackend-2.onrender.com/api';
 
 function getToken() {
   return localStorage.getItem('foodrush_token');
